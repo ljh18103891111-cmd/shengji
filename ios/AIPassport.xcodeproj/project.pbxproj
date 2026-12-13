@@ -1,0 +1,561 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00B54092CB4248FC8DFAC2C7 /* JournalAI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08177F116C6FC601F1C132BB /* JournalAI.swift */; };
+		10E3D90A5FB85F300241CACA /* PrivacyLock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B49893864E9600BE2C29BBE /* PrivacyLock.swift */; };
+		1C1C4C0B121449081005B506 /* ReminderExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7B42E157B7017FE4F7D1785 /* ReminderExporter.swift */; };
+		1C6F3953057AE8A38CE5E9A9 /* JournalTranscription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FC20B622FE087FFC4A4A8E2 /* JournalTranscription.swift */; };
+		23CD4CDE89539279122A8B6E /* BluetoothSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28B9FDF5BD4F0168EF070C8E /* BluetoothSync.swift */; };
+		4C24C99046628D6FAFB6C822 /* models in Resources */ = {isa = PBXBuildFile; fileRef = BE340F7959C59F1C5F9A787B /* models */; };
+		540258B82818FF0BC4F8D3B8 /* PassportApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87846FE76F6B2E71270ED3F6 /* PassportApp.swift */; };
+		565F5B450B238DDD42A89AD6 /* sherpa-onnx in Frameworks */ = {isa = PBXBuildFile; productRef = 56D803CCEA951126E792C485 /* sherpa-onnx */; };
+		5C24C007A368DDBD2CAF05BA /* JournalIntelligenceViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFA6E0682AD48CBBD8E9469E /* JournalIntelligenceViews.swift */; };
+		5E2D2A7AB97526E76669F48A /* PhoneRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEB03884DA526AECEC93CBB9 /* PhoneRecorder.swift */; };
+		6324B3D9726640730C0AC99C /* UITestAIEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77A0B117D9DECCE43F851EE /* UITestAIEndpoint.swift */; };
+		674EB94A97F2AC56B285BE81 /* MarkdownText.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B7B9FD635AE9590765485B /* MarkdownText.swift */; };
+		69FE33A9B6ACDBBACC938EC5 /* transfer-mtu64.json in Resources */ = {isa = PBXBuildFile; fileRef = 8BA9CD39C673D30FC2C55BD8 /* transfer-mtu64.json */; };
+		6E5CF9D49BEDE408230EC874 /* Playback.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0CAFFBFD3E452BB0C0B26F /* Playback.swift */; };
+		7E102709CA7470059C9D978D /* JournalTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 719C61F64442FCEEA7B6E998 /* JournalTheme.swift */; };
+		8DE901B552328D11C6B7F98E /* JournalCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF60A5186BBB77B72D7851A5 /* JournalCalendar.swift */; };
+		B0FC8DDC50767714E3F96E0B /* JournalUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2403334848CB4B9D42F7078E /* JournalUITests.swift */; };
+		C77A703DB5846951EF20909E /* PassportCore in Frameworks */ = {isa = PBXBuildFile; productRef = 021C9E08A24CCC9160216B19 /* PassportCore */; };
+		CD89DA9B54E7F25DDD371195 /* JournalTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7FDA009A6D50FD56C13307F /* JournalTimeline.swift */; };
+		E3E7539C12E8683213A8960B /* JournalSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 781D412078D16BA4F33CCA5B /* JournalSettings.swift */; };
+		FD5B8A59FD19E648BF4E8593 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 45BD15D28A0E14269DBDDAE1 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E38FCA3F484FAF6CBA7B9A38 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98FB07BBAFD32926B500A1A9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8043275060D6830A39B9404F;
+			remoteInfo = AIPassport;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		08177F116C6FC601F1C132BB /* JournalAI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalAI.swift; sourceTree = "<group>"; };
+		2403334848CB4B9D42F7078E /* JournalUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalUITests.swift; sourceTree = "<group>"; };
+		28B9FDF5BD4F0168EF070C8E /* BluetoothSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothSync.swift; sourceTree = "<group>"; };
+		2BFA492B5CB5C0AD006D3E84 /* ios */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ios; path = .; sourceTree = SOURCE_ROOT; };
+		45BD15D28A0E14269DBDDAE1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5B49893864E9600BE2C29BBE /* PrivacyLock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyLock.swift; sourceTree = "<group>"; };
+		5FC20B622FE087FFC4A4A8E2 /* JournalTranscription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalTranscription.swift; sourceTree = "<group>"; };
+		6F3E254D085276C85E2955AF /* AIPassportUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AIPassportUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		719C61F64442FCEEA7B6E998 /* JournalTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalTheme.swift; sourceTree = "<group>"; };
+		781D412078D16BA4F33CCA5B /* JournalSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalSettings.swift; sourceTree = "<group>"; };
+		87846FE76F6B2E71270ED3F6 /* PassportApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassportApp.swift; sourceTree = "<group>"; };
+		8BA9CD39C673D30FC2C55BD8 /* transfer-mtu64.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "transfer-mtu64.json"; sourceTree = "<group>"; };
+		A02F8B04DD42954A5E0247A3 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		AF0CAFFBFD3E452BB0C0B26F /* Playback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Playback.swift; sourceTree = "<group>"; };
+		B0B7B9FD635AE9590765485B /* MarkdownText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownText.swift; sourceTree = "<group>"; };
+		BE340F7959C59F1C5F9A787B /* models */ = {isa = PBXFileReference; lastKnownFileType = folder; name = models; path = Resources/models; sourceTree = SOURCE_ROOT; };
+		C77A0B117D9DECCE43F851EE /* UITestAIEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITestAIEndpoint.swift; sourceTree = "<group>"; };
+		CEB03884DA526AECEC93CBB9 /* PhoneRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneRecorder.swift; sourceTree = "<group>"; };
+		CFA6E0682AD48CBBD8E9469E /* JournalIntelligenceViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalIntelligenceViews.swift; sourceTree = "<group>"; };
+		DF60A5186BBB77B72D7851A5 /* JournalCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalCalendar.swift; sourceTree = "<group>"; };
+		EA57E67B7D151EC25B2EDCA5 /* AIPassport.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AIPassport.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7B42E157B7017FE4F7D1785 /* ReminderExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderExporter.swift; sourceTree = "<group>"; };
+		F7FDA009A6D50FD56C13307F /* JournalTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalTimeline.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		479A9410EC08A6F8886C3610 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C77A703DB5846951EF20909E /* PassportCore in Frameworks */,
+				565F5B450B238DDD42A89AD6 /* sherpa-onnx in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B3383B8A828E4CB50A0BFC8 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				2403334848CB4B9D42F7078E /* JournalUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		639E8607FF1B488EDC880BED /* tests */ = {
+			isa = PBXGroup;
+			children = (
+				8BA9CD39C673D30FC2C55BD8 /* transfer-mtu64.json */,
+			);
+			name = tests;
+			path = ../shared/tests;
+			sourceTree = "<group>";
+		};
+		6BFF5D25EA6C4F934A5F0E12 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				2BFA492B5CB5C0AD006D3E84 /* ios */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		6EC3B881EC9ECC58B6396F4F /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				A02F8B04DD42954A5E0247A3 /* Signing.xcconfig */,
+			);
+			name = ios;
+			path = .;
+			sourceTree = "<group>";
+		};
+		79EBE1A06FBB434669CDDA81 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				45BD15D28A0E14269DBDDAE1 /* Assets.xcassets */,
+				28B9FDF5BD4F0168EF070C8E /* BluetoothSync.swift */,
+				08177F116C6FC601F1C132BB /* JournalAI.swift */,
+				DF60A5186BBB77B72D7851A5 /* JournalCalendar.swift */,
+				CFA6E0682AD48CBBD8E9469E /* JournalIntelligenceViews.swift */,
+				781D412078D16BA4F33CCA5B /* JournalSettings.swift */,
+				719C61F64442FCEEA7B6E998 /* JournalTheme.swift */,
+				F7FDA009A6D50FD56C13307F /* JournalTimeline.swift */,
+				5FC20B622FE087FFC4A4A8E2 /* JournalTranscription.swift */,
+				B0B7B9FD635AE9590765485B /* MarkdownText.swift */,
+				87846FE76F6B2E71270ED3F6 /* PassportApp.swift */,
+				CEB03884DA526AECEC93CBB9 /* PhoneRecorder.swift */,
+				AF0CAFFBFD3E452BB0C0B26F /* Playback.swift */,
+				5B49893864E9600BE2C29BBE /* PrivacyLock.swift */,
+				F7B42E157B7017FE4F7D1785 /* ReminderExporter.swift */,
+				C77A0B117D9DECCE43F851EE /* UITestAIEndpoint.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9F38E459B0E484738FC273D7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EA57E67B7D151EC25B2EDCA5 /* AIPassport.app */,
+				6F3E254D085276C85E2955AF /* AIPassportUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D910BA44018CCD8D1083C348 = {
+			isa = PBXGroup;
+			children = (
+				BE340F7959C59F1C5F9A787B /* models */,
+				79EBE1A06FBB434669CDDA81 /* App */,
+				6EC3B881EC9ECC58B6396F4F /* ios */,
+				6BFF5D25EA6C4F934A5F0E12 /* Packages */,
+				639E8607FF1B488EDC880BED /* tests */,
+				2B3383B8A828E4CB50A0BFC8 /* UITests */,
+				9F38E459B0E484738FC273D7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8043275060D6830A39B9404F /* AIPassport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AFFAD66B5B6DB7B4A9C47B79 /* Build configuration list for PBXNativeTarget "AIPassport" */;
+			buildPhases = (
+				F1BF110EE6E4D695D35E63EB /* Sources */,
+				094C96C636D0C31A1E5927FB /* Resources */,
+				479A9410EC08A6F8886C3610 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AIPassport;
+			packageProductDependencies = (
+				021C9E08A24CCC9160216B19 /* PassportCore */,
+				56D803CCEA951126E792C485 /* sherpa-onnx */,
+			);
+			productName = AIPassport;
+			productReference = EA57E67B7D151EC25B2EDCA5 /* AIPassport.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FA59DA3A3807A844675A7602 /* AIPassportUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C3474DA359A0FDBA1252F61 /* Build configuration list for PBXNativeTarget "AIPassportUITests" */;
+			buildPhases = (
+				29757C4D1F3F37C40107F5A6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				383B26B280B2588D0ED18C17 /* PBXTargetDependency */,
+			);
+			name = AIPassportUITests;
+			packageProductDependencies = (
+			);
+			productName = AIPassportUITests;
+			productReference = 6F3E254D085276C85E2955AF /* AIPassportUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98FB07BBAFD32926B500A1A9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					8043275060D6830A39B9404F = {
+						ProvisioningStyle = Automatic;
+					};
+					FA59DA3A3807A844675A7602 = {
+						TestTargetID = 8043275060D6830A39B9404F;
+					};
+				};
+			};
+			buildConfigurationList = AAFCCE6B4E4533BF6B70880C /* Build configuration list for PBXProject "AIPassport" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D910BA44018CCD8D1083C348;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7F8FA5D11D8F867184CB1866 /* XCRemoteSwiftPackageReference "sherpa-onnx" */,
+				D74CB92F47C26F48772CC3C6 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9F38E459B0E484738FC273D7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8043275060D6830A39B9404F /* AIPassport */,
+				FA59DA3A3807A844675A7602 /* AIPassportUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		094C96C636D0C31A1E5927FB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD5B8A59FD19E648BF4E8593 /* Assets.xcassets in Resources */,
+				4C24C99046628D6FAFB6C822 /* models in Resources */,
+				69FE33A9B6ACDBBACC938EC5 /* transfer-mtu64.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		29757C4D1F3F37C40107F5A6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0FC8DDC50767714E3F96E0B /* JournalUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1BF110EE6E4D695D35E63EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23CD4CDE89539279122A8B6E /* BluetoothSync.swift in Sources */,
+				00B54092CB4248FC8DFAC2C7 /* JournalAI.swift in Sources */,
+				8DE901B552328D11C6B7F98E /* JournalCalendar.swift in Sources */,
+				5C24C007A368DDBD2CAF05BA /* JournalIntelligenceViews.swift in Sources */,
+				E3E7539C12E8683213A8960B /* JournalSettings.swift in Sources */,
+				7E102709CA7470059C9D978D /* JournalTheme.swift in Sources */,
+				CD89DA9B54E7F25DDD371195 /* JournalTimeline.swift in Sources */,
+				1C6F3953057AE8A38CE5E9A9 /* JournalTranscription.swift in Sources */,
+				674EB94A97F2AC56B285BE81 /* MarkdownText.swift in Sources */,
+				540258B82818FF0BC4F8D3B8 /* PassportApp.swift in Sources */,
+				5E2D2A7AB97526E76669F48A /* PhoneRecorder.swift in Sources */,
+				6E5CF9D49BEDE408230EC874 /* Playback.swift in Sources */,
+				10E3D90A5FB85F300241CACA /* PrivacyLock.swift in Sources */,
+				1C1C4C0B121449081005B506 /* ReminderExporter.swift in Sources */,
+				6324B3D9726640730C0AC99C /* UITestAIEndpoint.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		383B26B280B2588D0ED18C17 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8043275060D6830A39B9404F /* AIPassport */;
+			targetProxy = E38FCA3F484FAF6CBA7B9A38 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		32DB2DFAC086CE33A52B382B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		44980CCD675A6762E2D042D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.folotoy.aipassport.ios.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AIPassport;
+			};
+			name = Release;
+		};
+		5AA677EA462A049A22E636AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C5328BE8138C6CC708932BC9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A02F8B04DD42954A5E0247A3 /* Signing.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 20;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.folotoy.aipassport.ios;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E7AF973C2AE248BB59D535B0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.folotoy.aipassport.ios.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AIPassport;
+			};
+			name = Debug;
+		};
+		F0C3BDB92B6975EC40645ECC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A02F8B04DD42954A5E0247A3 /* Signing.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 20;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.folotoy.aipassport.ios;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1C3474DA359A0FDBA1252F61 /* Build configuration list for PBXNativeTarget "AIPassportUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7AF973C2AE248BB59D535B0 /* Debug */,
+				44980CCD675A6762E2D042D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AAFCCE6B4E4533BF6B70880C /* Build configuration list for PBXProject "AIPassport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5AA677EA462A049A22E636AD /* Debug */,
+				32DB2DFAC086CE33A52B382B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AFFAD66B5B6DB7B4A9C47B79 /* Build configuration list for PBXNativeTarget "AIPassport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0C3BDB92B6975EC40645ECC /* Debug */,
+				C5328BE8138C6CC708932BC9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		D74CB92F47C26F48772CC3C6 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7F8FA5D11D8F867184CB1866 /* XCRemoteSwiftPackageReference "sherpa-onnx" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/k2-fsa/sherpa-onnx";
+			requirement = {
+				kind = exactVersion;
+				version = 2.0.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		021C9E08A24CCC9160216B19 /* PassportCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PassportCore;
+		};
+		56D803CCEA951126E792C485 /* sherpa-onnx */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7F8FA5D11D8F867184CB1866 /* XCRemoteSwiftPackageReference "sherpa-onnx" */;
+			productName = "sherpa-onnx";
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 98FB07BBAFD32926B500A1A9 /* Project object */;
+}

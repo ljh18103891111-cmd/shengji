@@ -1,0 +1,16 @@
+# FoloToy AI Passport 8 MiB layout. The first nine entries are byte-for-byte
+# equivalent to the factory partition map recovered from the device and are
+# NEVER written by this firmware except for the new NVS keys described in docs.
+# Name,     Type, SubType, Offset,   Size,     Flags
+nvs,        data, nvs,     0x9000,   0x6000,
+phy_init,   data, phy,     0xf000,   0x1000,
+factory,    app,  factory, 0x10000,  0x300000,
+imgstore,   data, 0x82,    0x310000, 0x20000,
+imgframe,   data, 0x82,    0x330000, 0x26000,
+cardid,     data, nvs,     0x356000, 0x4000,
+imguser,    data, 0x82,    0x35a000, 0x20000,
+audio,      data, 0x82,    0x37a000, 0x80000,
+imgava,     data, 0x82,    0x3fa000, 0x100000,
+rec_state,  data, nvs,     0x4fa000, 0x4000,
+rec_meta,   data, 0x99,    0x4fe000, 0x40000,
+rec_audio,  data, 0x99,    0x540000, 0x2c0000,

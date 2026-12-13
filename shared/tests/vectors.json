@@ -1,0 +1,193 @@
+{
+  "protocol_version": 1,
+  "uuids": {
+    "service": "a6d04120-f803-4aa1-a85a-1a674f6885c0",
+    "control": "a6d04121-f803-4aa1-a85a-1a674f6885c0",
+    "data": "a6d04122-f803-4aa1-a85a-1a674f6885c0"
+  },
+  "device": "CC:3A:61:00:00:01",
+  "mtu": {
+    "requested": 517,
+    "minimum": 64,
+    "data_notification_payload_64": 61,
+    "data_content_max_64": 48,
+    "data_content_max_247": 231
+  },
+  "control_frames": {
+    "hello": {
+      "hex": "0001",
+      "parsed": {
+        "opcode": 0,
+        "protocol_version": 1
+      }
+    },
+    "time_sync": {
+      "hex": "01808ec80ca2010000",
+      "parsed": {
+        "opcode": 1,
+        "utc_ms": 1795510800000
+      }
+    },
+    "ack_101": {
+      "hex": "026500000000000000",
+      "parsed": {
+        "opcode": 2,
+        "item_id": 101
+      }
+    },
+    "retransmit_102": {
+      "hex": "036600000000000000",
+      "parsed": {
+        "opcode": 3,
+        "item_id": 102
+      }
+    }
+  },
+  "status": {
+    "hex": "13015707000000",
+    "parsed": {
+      "opcode": 19,
+      "state": 1,
+      "recording": true,
+      "cache_critical": false,
+      "battery": 87,
+      "pending": 7
+    }
+  },
+  "session": {
+    "session_id": 1234605616436508552,
+    "session_start_utc_ms": 1795510800000,
+    "total_samples": 184644,
+    "known_gap_samples": 8000,
+    "audio_input": "audio/session.wav",
+    "audio_input_sha256": "ea527b8977075f177256a1ecc843a910099a1eec894af150ca2b256120daaa89",
+    "synthetic_transcript_source": [
+      "今天下午三点开会，记得带电脑，会议地点在二楼会议室。",
+      "明天上午十点出发，别忘了带充电器。"
+    ]
+  },
+  "items": [
+    {
+      "item_id": 100,
+      "session_id": 1234605616436508552,
+      "type": 3,
+      "type_name": "SESSION_START",
+      "start_utc_ms": 1795510800000,
+      "sample_offset": 0,
+      "sample_count": 0,
+      "content_path": null,
+      "content_length": 0,
+      "content_crc32": 0,
+      "content_crc32_hex": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "begin_hex": "106400000000000000887766554433221103808ec80ca20100000000000000000000000000000000000000000000",
+      "end_hex": "126400000000000000",
+      "ack_hex": "026400000000000000"
+    },
+    {
+      "item_id": 101,
+      "session_id": 1234605616436508552,
+      "type": 1,
+      "type_name": "AUDIO",
+      "start_utc_ms": 1795510800000,
+      "sample_offset": 0,
+      "sample_count": 64000,
+      "content_path": "audio/seg-0.ogg",
+      "path": "audio/seg-0.ogg",
+      "content_length": 11684,
+      "content_crc32": 4269427869,
+      "content_crc32_hex": "fe7a4c9d",
+      "sha256": "9ef2105b41d4939825e4d2ac5a4b813135fd65de03706a2681c6c4877cc01de9",
+      "begin_hex": "106500000000000000887766554433221101808ec80ca2010000000000000000000000fa0000a42d00009d4c7afe",
+      "end_hex": "126500000000000000",
+      "ack_hex": "026500000000000000"
+    },
+    {
+      "item_id": 102,
+      "session_id": 1234605616436508552,
+      "type": 1,
+      "type_name": "AUDIO",
+      "start_utc_ms": 1795510804000,
+      "sample_offset": 64000,
+      "sample_count": 64000,
+      "content_path": "audio/seg-1.ogg",
+      "path": "audio/seg-1.ogg",
+      "content_length": 10151,
+      "content_crc32": 2405027035,
+      "content_crc32_hex": "8f59ccdb",
+      "sha256": "a1cf735fcd4b0e9b9de845cc9db5a3f0f14f6cfb34c7c0209441599c8668a449",
+      "begin_hex": "106600000000000000887766554433221101209ec80ca201000000fa00000000000000fa0000a7270000dbcc598f",
+      "end_hex": "126600000000000000",
+      "ack_hex": "026600000000000000"
+    },
+    {
+      "item_id": 103,
+      "session_id": 1234605616436508552,
+      "type": 1,
+      "type_name": "AUDIO",
+      "start_utc_ms": 1795510808000,
+      "sample_offset": 128000,
+      "sample_count": 48644,
+      "content_path": "audio/seg-2.ogg",
+      "path": "audio/seg-2.ogg",
+      "content_length": 8897,
+      "content_crc32": 3874492458,
+      "content_crc32_hex": "e6f0102a",
+      "sha256": "4dbf9c4d77a0c3d7419f91dcb729ca212067814a38a897779288280ba2f95902",
+      "begin_hex": "106700000000000000887766554433221101c0adc80ca201000000f401000000000004be0000c12200002a10f0e6",
+      "end_hex": "126700000000000000",
+      "ack_hex": "026700000000000000"
+    },
+    {
+      "item_id": 104,
+      "session_id": 1234605616436508552,
+      "type": 2,
+      "type_name": "MARKER",
+      "start_utc_ms": 1795510806000,
+      "sample_offset": 96000,
+      "sample_count": 0,
+      "content_path": null,
+      "content_length": 0,
+      "content_crc32": 0,
+      "content_crc32_hex": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "begin_hex": "106800000000000000887766554433221102f0a5c80ca20100000077010000000000000000000000000000000000",
+      "end_hex": "126800000000000000",
+      "ack_hex": "026800000000000000"
+    },
+    {
+      "item_id": 105,
+      "session_id": 1234605616436508552,
+      "type": 5,
+      "type_name": "KNOWN_GAP",
+      "start_utc_ms": 1795510811040,
+      "sample_offset": 176644,
+      "sample_count": 8000,
+      "content_path": null,
+      "content_length": 0,
+      "content_crc32": 0,
+      "content_crc32_hex": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "begin_hex": "106900000000000000887766554433221105a0b9c80ca201000004b2020000000000401f00000000000000000000",
+      "end_hex": "126900000000000000",
+      "ack_hex": "026900000000000000"
+    },
+    {
+      "item_id": 106,
+      "session_id": 1234605616436508552,
+      "type": 4,
+      "type_name": "SESSION_STOP",
+      "start_utc_ms": 1795510811540,
+      "sample_offset": 184644,
+      "sample_count": 0,
+      "content_path": null,
+      "content_length": 0,
+      "content_crc32": 0,
+      "content_crc32_hex": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "begin_hex": "106a0000000000000088776655443322110494bbc80ca201000044d1020000000000000000000000000000000000",
+      "end_hex": "126a00000000000000",
+      "ack_hex": "026a00000000000000"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+// Set DEVELOPMENT_TEAM in Xcode or in the local override.
+#include? "LocalSigning.xcconfig"

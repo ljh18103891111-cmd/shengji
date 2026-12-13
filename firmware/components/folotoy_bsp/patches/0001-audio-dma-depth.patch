@@ -1,0 +1,17 @@
+--- /tmp/bsp_audio.orig.c	2026-11-24 23:25:50
++++ src/bsp_audio.c	2026-11-24 23:55:41
+@@ -303,8 +303,12 @@
+     i2s_chan_config_t chan = {
+         .id = BSP_I2S_PORT,
+         .role = I2S_ROLE_MASTER,
+-        .dma_desc_num = 6,
+-        .dma_frame_num = 240,
++        // FoloToy recorder patch: 6 x 240 frames is only 90 ms at 16 kHz. Segment
++        // sealing writes/erases SPI flash with the cache disabled, which can stall
++        // the consumer task longer than that. 12 x 480 keeps ~360 ms of capture
++        // in DMA; the 0.96 s PCM ring adds further margin.
++        .dma_desc_num = 12,
++        .dma_frame_num = 480,
+         .auto_clear_after_cb = true,
+         .auto_clear_before_cb = false,
+         .intr_priority = 0,

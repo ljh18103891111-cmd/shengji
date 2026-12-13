@@ -1,0 +1,44 @@
+.DS_Store
+*.swp
+*~
+.env
+.env.*
+!.env.example
+.claude/
+*.pem
+*.key
+*.p8
+*.p12
+*.mobileprovision
+*.log
+*.xcarchive
+*.ipa
+*.zip
+/dist/
+__pycache__/
+
+# Keep local signing settings and speech models out of Git.
+/ios/.swiftpm/
+/ios/Resources/models/*
+!/ios/Resources/models/.gitkeep
+*.onnx
+
+# Generated ESP-IDF and host outputs
+/firmware/build/
+/firmware/host/build/
+/firmware/host/out/
+/firmware/managed_components/
+/firmware/sdkconfig
+/firmware/sdkconfig.old
+
+# Local audio and exports. Only the synthetic protocol fixtures are tracked.
+*.wav
+*.ogg
+*.m4a
+*.mp3
+*.caf
+*.pcm
+*.aac
+*.opus
+!shared/tests/audio/session.wav
+!shared/tests/audio/seg-[012].ogg

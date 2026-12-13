@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+  <key>CFBundleDisplayName</key><string>声记</string>
+  <key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+  <key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+  <key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+  <key>LSRequiresIPhoneOS</key><true/>
+  <key>NSBluetoothAlwaysUsageDescription</key><string>声记通过蓝牙连接 AI Passport 卡片，将原音和标记保存到 iPhone。</string>
+  <key>NSMicrophoneUsageDescription</key><string>用于通过 iPhone 麦克风直接录制随身语音日记。</string>
+  <key>NSFaceIDUsageDescription</key><string>用于通过面容 ID 保护您的私人语音和文字日记。</string>
+  <key>NSRemindersUsageDescription</key><string>用于将 AI 提取的待办事项一键添加到系统提醒事项。</string>
+  <key>BGTaskSchedulerPermittedIdentifiers</key>
+  <array><string>com.folotoy.aipassport.ios.transcription</string></array>
+  <key>UIBackgroundModes</key>
+  <array><string>bluetooth-central</string><string>audio</string><string>processing</string></array>
+  <key>UILaunchScreen</key><dict/>
+  <key>UISupportedInterfaceOrientations</key>
+  <array><string>UIInterfaceOrientationPortrait</string></array>
+</dict>
+</plist>
